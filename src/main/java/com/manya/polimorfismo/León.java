@@ -1,4 +1,4 @@
-package com.manya;
+package com.manya.polimorfismo;
 
 public class León extends Animal{
     

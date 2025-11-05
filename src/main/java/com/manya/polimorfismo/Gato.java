@@ -1,4 +1,4 @@
-package com.manya;
+package com.manya.polimorfismo;
 
 public class Gato extends Animal {
     public Gato(String foto, String comida, boolean hambriento, String ubicacion, String limites) {
